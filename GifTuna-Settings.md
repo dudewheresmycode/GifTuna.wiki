@@ -16,7 +16,6 @@ This turns bayer dithering on or off altogether.
 ### Dither Grid
 Sets the scale of the dither pattern (how much of the crosshatch pattern is visible). A low value means more visible pattern for less banding, and higher value means less visible pattern at the cost of more banding.
 
-[[Palette Mode|palette-mode]] 
 ### Palette Mode
 `Full`
 Compute full frame histograms for the entire file.
